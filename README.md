@@ -2,14 +2,18 @@
 ![](https://github.com/emmanuel-cruz-dev/emmanuel-cruz-dev/blob/main/banner-link1.jpg)
 <br/>
 
-## 👨‍💻 Full Stack Developer (Frontend Specialized)
-**Full Stack Developer** with a strong focus on frontend development, specializing in **Angular**, **Next.js**, **React**, **TypeScript**, and modern UI architectures.
+## 👨‍💻 Full Stack Developer
 
-I build scalable end-to-end applications using technologies like **Node.js**, **Java (Spring Boot)**, and **FastAPI**, combining solid backend logic with high-quality, responsive user interfaces.
+**Full Stack Developer** focused on building scalable, maintainable, and end-to-end web applications using modern technologies and software development best practices.
 
-I have experience working on production-ready applications across domains such as healthcare, e-commerce, fitness, and inventory systems, collaborating closely with designers and developers to deliver pixel-perfect implementations from Figma.
+I develop modern user interfaces and robust backend solutions, working with technologies such as **React**, **Angular**, **Next.js**, **TypeScript**, **Node.js**, **NestJS**, **Java (Spring Boot)**, and **FastAPI**.
 
-Currently pursuing a **Technical Degree in Software Development** while actively developing fullstack applications and improving my backend and system design skills.
+Experienced in designing and consuming **REST APIs**, working with relational and NoSQL databases, implementing authentication systems, and applying clean architecture principles to build reliable software solutions.
+
+I have collaborated in agile teams (**Scrum/Kanban**) across projects in healthcare, e-commerce, fitness, and inventory management, contributing throughout the software development lifecycle.
+
+Currently pursuing a **Technical Degree in Software Development**, while continuously expanding my knowledge of backend development, software architecture, and fullstack engineering.
+
 <br/>
 
 ## 💼 Recent Experience
